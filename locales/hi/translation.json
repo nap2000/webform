@@ -25,6 +25,9 @@
             "heading": "एप्लिकेशन अपडेट हो गया!",
             "msg": "इस फॉर्म  का एक नया संस्करण डाउनलोड किया गया है। अपडेटेड  संस्करण लोड करने के लिए इस पेज को रिफ्रेश  करें।"
         },
+        "closing": {
+            "heading": "बंद हो रहा है..."
+        },
         "default": {
             "button": "बंद करे",
             "heading": "चेतावनी"
@@ -45,6 +48,9 @@
         "formupdated": {
             "heading": " फॉर्म अपडेट हो गया!",
             "msg": "इस फार्म का एक नया संस्करण डाउनलोड किया गया है। अद्यतन संस्करण लोड करने के लिए इस पेज को रिफ्रेश करें।"
+        },
+        "gotonotfound": {
+            "msg": "फॉर्म में प्रश्न \"__path__\" नहीं मिला। क्या इस प्रश्न का संदर्भ सही है?"
         },
         "loaderror": {
             "editadvice": "कृपया इस रिकॉर्ड को नहीं बदलें जब तक  इसका समाधान हो नहीं जाता है।",
@@ -98,12 +104,19 @@
                 "निम्नलिखित मीडिया फ़ाइलों को प्राप्त नहीं किया जा सकता है: __failedFiles__।  इन फ़ाइलों के बिना फॉर्म सफलतापूर्वक जमा हो गया",
                 "Please contact __supportEmail__ to report a bug and if possible explain how the issue can be reproduced."
             ],
-            "heading": "जमा करने में असफल"
+            "heading": "जमा करने में असफल",
+            "missingfiles": "ये फ़ाइलें नहीं मिलीं: __files__",
+            "accesskey": "पहुँच कुंजी प्राप्त करना विफल: __error__"
         },
         "submissionsuccess": {
             "heading": "सफलतापूर्वक जमा हो गया",
             "msg": "आपका डेटा जमा हो  गया!",
             "redirectmsg": "अब आपको पुनः निर्देशित किया जाएगा।"
+        },
+        "thanks": {
+            "heading": "भाग लेने के लिए धन्यवाद!",
+            "msg": "अब आप यह विंडो बंद कर सकते हैं।",
+            "msgTaken": "आप यह सर्वेक्षण पहले ही पूरा कर चुके हैं।"
         },
         "validationerror": {
             "msg": "फार्म में त्रुटियां हैं। कृपया लाल रंग में चिह्नित फील्ड देखें।"
@@ -118,7 +131,14 @@
         },
         "returning": {
             "heading": "वापस जा रहे हैं"
+        },
+        "file_storage": {
+            "no_fs": "आपका ब्राउज़र बड़े अटैचमेंट के भंडारण का समर्थन नहीं करता। इसलिए यदि आप 2 मेगाबाइट से बड़ी मीडिया फ़ाइलें जोड़ रहे हैं तो ड्राफ़्ट के रूप में न सहेजें।  साथ ही यदि डेटा सबमिट करते समय आप ऑफ़लाइन हैं तो ये अटैचमेंट शायद न भेजे जाएँ।"
         }
+    },
+    "barcode": {
+        "select_device": "वीडियो स्रोत बदलें",
+        "stop": "रोकें"
     },
     "confirm": {
         "autosaveload": {
@@ -187,6 +207,12 @@
         "admin": "सर्वेक्षण व्यवस्थापक से संपर्क करें।",
         "support": "कृपया __supportEmail__ से संपर्क करें।"
     },
+    "drawwidget": {
+        "annotation": "फ़ाइल और चित्र",
+        "done": "हो गया",
+        "drawing": "चित्र",
+        "signature": "हस्ताक्षर"
+    },
     "enketo": {
         "power": "द्वारा संचालित"
     },
@@ -207,8 +233,22 @@
     "feedback": {
         "header": "सूचना"
     },
+    "filepicker": {
+        "cancelCapture": "रद्द करें",
+        "chooseExisting": "मौजूदा फ़ाइल चुनें",
+        "file": "फ़ाइल",
+        "notFound": "फ़ाइल __existing__ नहीं मिली (यदि पहले सबमिट हो चुकी है और आप इसे रखना चाहते हैं तो बिना बदले छोड़ दें)।",
+        "placeholder": "फ़ाइल अपलोड करने के लिए यहाँ क्लिक करें। (< __maxSize__)",
+        "recordAudio": "ऑडियो रिकॉर्ड करें",
+        "recordVideo": "वीडियो रिकॉर्ड करें",
+        "resetWarning": "इससे __item__ हट जाएगा। क्या आप वाकई ऐसा करना चाहते हैं?",
+        "takePhoto": "फ़ोटो लें",
+        "toolargeerror": "फ़ाइल बहुत बड़ी है (> __maxSize__)",
+        "waitingForPermissions": "उपयोगकर्ता अनुमतियों की प्रतीक्षा है।"
+    },
     "form": {
         "chooseLanguage": "भाषा चुनें",
+        "index": "अनुक्रमणिका",
         "logout": "लोग आउट",
         "pages": {
             "back": "वापस  जाएँ",
@@ -219,6 +259,9 @@
         "required": "required"
     },
     "formfooter": {
+        "complete": {
+            "btn": "पूरा करें"
+        },
         "savedraft": {
             "btn": "ड्राफ्ट को सहेजें",
             "label": "ड्राफ्ट के रूप में सहेजें \n "
@@ -237,16 +280,27 @@
         "accuracy": "accuracy (m)",
         "altitude": "altitude (m)",
         "closepolygon": "close polygon",
+        "detectDenied": "आपके स्थान का उपयोग करने की अनुमति अस्वीकार कर दी गई। ब्राउज़र सेटिंग्स में इस साइट के लिए स्थान पहुँच की अनुमति दें और फिर प्रयास करें।",
+        "detectInsecure": "आपका स्थान केवल सुरक्षित (https) कनेक्शन पर ही रिकॉर्ड किया जा सकता है।",
+        "detectTimeout": "आपका स्थान समय पर निर्धारित नहीं हो सका। ऐसी जगह जाएँ जहाँ से आसमान साफ़ दिखे और फिर प्रयास करें।",
+        "detectUnavailable": "आपका स्थान निर्धारित नहीं हो सका। जाँचें कि इस उपकरण पर स्थान चालू है।",
         "kmlcoords": "KML coordinates",
         "kmlpaste": "paste KML coordinates here",
         "latitude": "latitude (x.y °)",
         "longitude": "longitude (x.y °)",
         "points": "points",
-        "searchPlaceholder": "search for place or address"
+        "removePoint": "इससे वर्तमान भू-बिंदु भू-बिंदुओं की सूची से पूरी तरह हट जाएगा और इसे पूर्ववत नहीं किया जा सकता। क्या आप वाकई ऐसा करना चाहते हैं?",
+        "searchPlaceholder": "search for place or address",
+        "bordersintersectwarning": "सीमाएँ एक-दूसरे को काट नहीं सकतीं। बिंदु वापस रखा गया है।",
+        "removeall": "सभी बिंदु हटाएँ",
+        "undo": "पूर्ववत करें"
     },
     "here": "यहाँ",
     "home": {
         "msg": "__appTitle__ चल रहा है! अपने __serverName__ स्थापना से Webform फ़ॉर्मों का उपयोग करें।"
+    },
+    "imagemap": {
+        "svgNotFound": "SVG चित्र नहीं मिला"
     },
     "langs": {
         "ar": "अरबी",
@@ -256,20 +310,34 @@
         "en": "अंग्रेज़ी",
         "es": "स्पेनिश",
         "fa": "फ़ारसी",
+        "fi": "फ़िनिश",
         "fr": "फ्रेंच",
         "he": "यहूदी",
         "hi": "हिंदी",
         "it": "इतालवी",
         "km": "खमेर",
+        "lo": "लाओ",
         "nl": "डच",
         "no": "नार्वेजियन",
+        "pl": "पोलिश",
+        "pt": "पुर्तगाली",
         "ro": "रोमानियाई",
+        "ru": "रूसी",
         "sk": "स्लोवाक",
         "supported": "यह बोलियाँ समर्थित हैं :",
+        "sv": "स्वीडिश",
         "sw": "स्वाहिली",
         "th": "थाई",
         "vi": "वियतनामी",
         "zh": "चीनी"
+    },
+    "literacywidget": {
+        "finish": "समाप्त करें",
+        "start": "शुरू करें"
+    },
+    "log": {
+        "delete": "हटाएँ",
+        "submit": "सबमिट करें"
     },
     "page": {
         "modernbrowsers": {
@@ -298,13 +366,19 @@
             "username": "उपयोगकर्ता का नाम"
         }
     },
+    "rankwidget": {
+        "clickstart": "शुरू करने के लिए क्लिक करें",
+        "tapstart": "शुरू करने के लिए टैप करें"
+    },
     "record-list": {
         "export": "निर्यात करें",
+        "history": "इतिहास",
         "msg1": "रिकॉर्ड आपके ब्राउज़र में तब तक संग्रहित रहते हैं, जब तक वे अपलोड नहीं होते ( भले ही आप अपने कंप्यूटर को बंद कर दें या ऑफलाइन हो जाएँ)।",
         "msg2": "Queued records, except those marked as draft __icon__, are uploaded automatically, in the background, every 5 minutes when the web page is open and an Internet connection is available.",
         "msg2-nodraft": "Queued records are uploaded automatically, in the background, every 5 minutes when the web page is open and an Internet connection is available.",
         "msg3": "To force an upload in between automatic attempts, click Upload.",
         "norecords": "कोई रिकॉर्ड पंक्तिबद्ध नहीं है",
+        "nocomprecords": "कतार में कोई पूरा रिकॉर्ड नहीं है",
         "title": "कतार",
         "upload": "अपलोड"
     },
@@ -326,9 +400,39 @@
         "http401": " डेटा  सर्वर के साथ प्रमाणीकरण समस्या है।",
         "http403": "इस डेटा सर्वर से डेटा पोस्ट करने की अनुमति नहीं है।",
         "http404": "डेटा सर्वर पर जमा करने की  सेवा नहीं मिली ।",
+        "http408": "डेटा सर्वर का समय समाप्त हो गया।",
         "http413": "डेटा बहुत बड़ा है।",
         "http4xx": "जमा करने  पर डेटा सर्वर पर अज्ञात समस्या है।",
-        "http500": "आपके फार्म का डेटा सर्वर या Webform का सर्वर डाउन है। बाद में फिर से कोशिश करें या __supportEmail__ से संपर्क करें।"
+        "http500": "आपके फार्म का डेटा सर्वर या Webform का सर्वर डाउन है। बाद में फिर से कोशिश करें या __supportEmail__ से संपर्क करें।",
+        "http504": "डेटा सर्वर से कनेक्शन स्थापित नहीं हो सका।"
     },
-    "version": "संस्करण:"
+    "version": "संस्करण:",
+    "widget": {
+        "comment": {
+            "update": "अपडेट करें"
+        }
+    },
+    "msg_send_notification": "सूचना भेजें",
+    "c_queue": "सहेजें",
+    "c_extra_attach": "अतिरिक्त अटैचमेंट",
+    "c_target": "प्रकार",
+    "c_email": "ईमेल",
+    "c_subject": "विषय",
+    "c_content": "सामग्री",
+    "c_attach": "अटैचमेंट",
+    "c_none": "कोई नहीं",
+    "c_sms": "फ़ोन",
+    "c_channel": "चैनल",
+    "n_conv_type": "वार्तालाप का उत्तर दें",
+    "n_wf": "वेब फॉर्म",
+    "n_pdfp": "PDF पोर्ट्रेट",
+    "n_pdfl": "PDF लैंडस्केप",
+    "n_si": "प्रेषक आईडी",
+    "n_their_nbr": "उनका नंबर",
+    "n_spec_nbr": "नंबर निर्दिष्ट करें",
+    "conversation": {
+        "received": "प्राप्त",
+        "sent": "भेजा गया",
+        "email": "ईमेल"
+    }
 }
