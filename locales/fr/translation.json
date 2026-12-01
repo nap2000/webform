@@ -25,6 +25,9 @@
             "heading": "Application mise à jour!",
             "msg": "Une nouvelle version de cette application a été téléchargée. Actualiser cette page pour charger la version mise à jour."
         },
+        "closing": {
+            "heading": "Fermeture..."
+        },
         "default": {
             "button": "Fermer",
             "heading": "Alerte"
@@ -45,6 +48,9 @@
         "formupdated": {
             "heading": "Formulaire mis à jour!",
             "msg": "Une nouvelle version du formulaire a été téléchargée. Actualiser cette page pour charger la version mise à jour."
+        },
+        "gotonotfound": {
+            "msg": "La question \"__path__\" est introuvable dans le formulaire. La référence à cette question est-elle correcte ?"
         },
         "loaderror": {
             "editadvice": "Il est conseillé de ne pas modifier cet enregistrement jusqu'à ce que ce soit résolu. ",
@@ -98,12 +104,19 @@
                 "Les fichiers de média suivants n'ont pu être récupérés : __failedFiles__. La soumisson a été exécutée avec succès sans ces fichiers . ",
                 "Merci de contacter __supportEmail__ afin de rapporter un bug, et si possible expliquer comment le problème peut être reproduit. "
             ],
-            "heading": "La soumission n'a pas abouti"
+            "heading": "La soumission n'a pas abouti",
+            "missingfiles": "Impossible de trouver les fichiers suivants : __files__",
+            "accesskey": "Impossible d'obtenir la clé d'accès : __error__"
         },
         "submissionsuccess": {
             "heading": "Soumission réussie",
             "msg": "Vos données ont été soumises !",
             "redirectmsg": "Vous allez maintenant être redirigé."
+        },
+        "thanks": {
+            "heading": "Merci de votre participation !",
+            "msg": "Vous pouvez maintenant fermer cette fenêtre.",
+            "msgTaken": "Vous avez déjà rempli cette enquête."
         },
         "validationerror": {
             "msg": "Le formulaire contient des erreurs. Merci de vérifier les champs marqués en rouge."
@@ -118,7 +131,14 @@
         },
         "returning": {
             "heading": "Retour"
+        },
+        "file_storage": {
+            "no_fs": "Votre navigateur ne prend pas en charge le stockage des pièces jointes volumineuses. Si vous ajoutez des fichiers médias de plus de 2 mégaoctets, n'enregistrez donc pas comme brouillon.  De plus, si vous êtes hors ligne au moment de soumettre les données, ces pièces jointes risquent de ne pas être envoyées."
         }
+    },
+    "barcode": {
+        "select_device": "Changer la source vidéo",
+        "stop": "Arrêter"
     },
     "confirm": {
         "autosaveload": {
@@ -187,6 +207,12 @@
         "admin": "S'il vous plaît contactez l'administrateur de cette enquête ",
         "support": "Contactez __supportEmail__ s'il vous plaît."
     },
+    "drawwidget": {
+        "annotation": "fichier et dessin",
+        "done": "Terminé",
+        "drawing": "dessin",
+        "signature": "signature"
+    },
     "enketo": {
         "power": "Propulsé par"
     },
@@ -207,8 +233,22 @@
     "feedback": {
         "header": "Information"
     },
+    "filepicker": {
+        "cancelCapture": "Annuler",
+        "chooseExisting": "Choisir un fichier existant",
+        "file": "fichier",
+        "notFound": "Le fichier __existing__ est introuvable (laissez inchangé s'il a déjà été soumis et que vous souhaitez le conserver).",
+        "placeholder": "Cliquez ici pour téléverser un fichier. (< __maxSize__)",
+        "recordAudio": "Enregistrer de l'audio",
+        "recordVideo": "Enregistrer une vidéo",
+        "resetWarning": "Cela supprimera __item__. Voulez-vous vraiment continuer ?",
+        "takePhoto": "Prendre une photo",
+        "toolargeerror": "Fichier trop volumineux (> __maxSize__)",
+        "waitingForPermissions": "En attente des autorisations de l'utilisateur."
+    },
     "form": {
         "chooseLanguage": "Choisissez votre langue",
+        "index": "Index",
         "logout": "se déconnecter",
         "pages": {
             "back": "Retour",
@@ -219,6 +259,9 @@
         "required": "requis"
     },
     "formfooter": {
+        "complete": {
+            "btn": "Terminer"
+        },
         "savedraft": {
             "btn": "Sauvegarder le brouillon",
             "label": "Enregistrer en tant que Brouillon"
@@ -237,16 +280,27 @@
         "accuracy": "précision (m)",
         "altitude": "altitude (m)",
         "closepolygon": "fermer le polygone",
+        "detectDenied": "L'autorisation d'utiliser votre position a été refusée. Autorisez l'accès à la position pour ce site dans les paramètres du navigateur et réessayez.",
+        "detectInsecure": "Votre position ne peut être enregistrée que via une connexion sécurisée (https).",
+        "detectTimeout": "Votre position n'a pas pu être déterminée à temps. Placez-vous dans un endroit avec une vue dégagée du ciel et réessayez.",
+        "detectUnavailable": "Votre position n'a pas pu être déterminée. Vérifiez que la localisation est activée sur cet appareil.",
         "kmlcoords": "coordonnées KML",
         "kmlpaste": "Coller les coordonnées KML ici",
         "latitude": "latitude (x.y °)",
         "longitude": "longitude (x.y °)",
         "points": "points",
-        "searchPlaceholder": "Chercher un lieu ou une adresse"
+        "removePoint": "Cela supprimera définitivement le géopoint actuel de la liste des géopoints et ne pourra pas être annulé. Voulez-vous vraiment continuer ?",
+        "searchPlaceholder": "Chercher un lieu ou une adresse",
+        "bordersintersectwarning": "Les bordures ne peuvent pas se croiser. Le point a été remis en place.",
+        "removeall": "supprimer tous les points",
+        "undo": "annuler"
     },
     "here": "ici",
     "home": {
         "msg": "__appTitle__ est lancé ! Merci d'accéder aux formulaires Webform depuis votre installation __serverName__."
+    },
+    "imagemap": {
+        "svgNotFound": "L'image SVG est introuvable"
     },
     "langs": {
         "ar": "Arabe",
@@ -256,20 +310,34 @@
         "en": "Anglais",
         "es": "Espagnol",
         "fa": "Persan",
+        "fi": "Finnois",
         "fr": "Français",
         "he": "Hébreu",
         "hi": "Hindi",
         "it": "Italien",
         "km": "Khmer",
+        "lo": "Lao",
         "nl": "Néerlandais",
         "no": "Norvégien",
+        "pl": "Polonais",
+        "pt": "Portugais",
         "ro": "Roumain",
+        "ru": "Russe",
         "sk": "Slovaque",
         "supported": "Langues supportées :",
+        "sv": "Suédois",
         "sw": "Swahili",
         "th": "Thaï",
         "vi": "Vietnamien",
         "zh": "Chinois"
+    },
+    "literacywidget": {
+        "finish": "Terminer",
+        "start": "Commencer"
+    },
+    "log": {
+        "delete": "Supprimer",
+        "submit": "Soumettre"
     },
     "page": {
         "modernbrowsers": {
@@ -298,13 +366,19 @@
             "username": "Identifiant"
         }
     },
+    "rankwidget": {
+        "clickstart": "Cliquez pour commencer",
+        "tapstart": "Appuyez pour commencer"
+    },
     "record-list": {
         "export": "Exporter",
+        "history": "Historique",
         "msg1": "Les enregistrements sont sauvegardés par le navigateur jusqu'à ce qu'ils soient transmis au serveur (même si l'ordinateur est éteint ou déconnecté).",
         "msg2": "Les enregistrements en file d'attente, à l'exception de ceux marqués comme brouillon __icon__, sont soumis automatiquement en arrière-plan, toutes les 5 minutes, quand la page web est ouverte et la connexion disponible. Pour forcer la transmission entre les tentatives automatiques, cliquer sur Transmettre.",
         "msg2-nodraft": "Les enregistrements en file d'attente sont transmis autoomatiquement en arrière-plan toutes les 5 minutes, quand la page web est ouverte, et une connexion Internet disponible. ",
         "msg3": "Pour forcer une transmission entre les tentatives automatiques, cliquez sur Transmettre.",
         "norecords": "aucun enregistrement dans la file d'attente",
+        "nocomprecords": "Aucun enregistrement terminé n'est en file d'attente",
         "title": "File d'attente",
         "upload": "Transmettre"
     },
@@ -326,9 +400,39 @@
         "http401": "Problème d'authentification avec le serveur.",
         "http403": "Non autorisé à soumettre des données sur ce serveur.",
         "http404": "Le service de soumission n'a pas été trouvé sur le serveur.",
+        "http408": "Délai d'attente du serveur de données dépassé.",
         "http413": "Les données sont trop volumineuses.",
         "http4xx": "Probème inconnu de soumission sur le serveur.",
-        "http500": "Le serveur de données pour votre formulaire, ou le serveur Webform, n'est pas accessible. Ré-essayez plus tard ou contactez __supportEmail__."
+        "http500": "Le serveur de données pour votre formulaire, ou le serveur Webform, n'est pas accessible. Ré-essayez plus tard ou contactez __supportEmail__.",
+        "http504": "Impossible d'établir la connexion avec le serveur de données."
     },
-    "version": "version :"
+    "version": "version :",
+    "widget": {
+        "comment": {
+            "update": "Mettre à jour"
+        }
+    },
+    "msg_send_notification": "Envoyer une notification",
+    "c_queue": "Enregistrer",
+    "c_extra_attach": "Pièces jointes supplémentaires",
+    "c_target": "Type",
+    "c_email": "E-mails",
+    "c_subject": "Objet",
+    "c_content": "Contenu",
+    "c_attach": "Pièce jointe",
+    "c_none": "Aucun",
+    "c_sms": "Téléphone",
+    "c_channel": "Canal",
+    "n_conv_type": "Répondre à la conversation",
+    "n_wf": "Formulaire web",
+    "n_pdfp": "PDF portrait",
+    "n_pdfl": "PDF paysage",
+    "n_si": "Identifiant de l'expéditeur",
+    "n_their_nbr": "Leur numéro",
+    "n_spec_nbr": "Indiquer le numéro",
+    "conversation": {
+        "received": "Reçu",
+        "sent": "Envoyé",
+        "email": "E-mail"
+    }
 }
