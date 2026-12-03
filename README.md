@@ -1,5 +1,9 @@
 # Smap Webform
 
+> **This repository is archived.**  Webform is now part of the
+> [prop-smapserver](https://github.com/nap2000/prop-smapserver) repository, in the `webform` folder, with its
+> history, from the January 2027 release (branch `january`).  Make changes there.
+
 A fork of [Enketo Core](https://github.com/enketo/enketo-core) integrated with the [Smap](https://www.smap.com.au) survey platform. Renders ODK XForms (XML) into interactive HTML forms in the browser, with Smap-specific extensions for offline draft storage, media attachment batching, barcode scanning, and submission to OpenRosa-compatible servers.
 
 ## Purpose
